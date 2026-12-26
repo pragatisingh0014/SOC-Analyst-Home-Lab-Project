@@ -36,13 +36,13 @@ This project simulates active network reconnaissance and credential brute-force 
 ## Proof of Work (Screenshots)
 
 ### 1. Nmap Reconnaissance & Hydra SMB Brute-Force Execution
-![Nmap and Hydra Execution](screenshots/01-nmap-hydra-execution.png)
+![Nmap and Hydra Execution](Screenshots/01-nmap-hydra-execution.png)
 
 ### 2. Wireshark Live Packet Capture & Protocol Filtering
-![Wireshark Capture](screenshots/02-wireshark-packet-capture.png)
+![Wireshark Capture](Screenshots/02-wireshark-packet-capture.png)
 
 ### 3. Splunk Sysmon Network Connection Detection (`Event ID 3`)
-![Splunk Network Detection](screenshots/03-splunk-network-detection.png)
+![Splunk Network Detection](Screenshots/03-splunk-network-detection.png)
 
 ## Key Takeaways & Defensive Mitigations
 * **Observation:** Windows Defender Firewall actively filtered incoming scan probes on ports `135, 139, 445, 3389`, blocking unauthorized SMB brute-force connections before authentication could succeed.
